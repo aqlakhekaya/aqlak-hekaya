@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عقلك حكاية — أسرار العقل البشري بالعامية</title>
+<meta name="description" content="قناة عقلك حكاية: حكايات من جوّا دماغك — الذاكرة، الأحلام، المشاعر — بالعلم ومن غير خرافات. اتفرج على الحلقات والشورتس.">
+<meta name="theme-color" content="#08090d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="عقلك حكاية — أسرار العقل البشري">
+<meta property="og:description" content="حكايات من جوّا دماغك، بالعلم ومن غير خرافات. اشترك وافتح كل الحلقات والشورتس.">
+<meta property="og:image" content="https://i.ytimg.com/vi/DkBtSNKEfBI/maxresdefault.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308090d'/%3E%3Cpath d='M32 14c-8 0-14 5-14 12 0 3 1 5 2 7-2 2-3 4-3 6 0 6 6 11 15 11s15-5 15-11c0-2-1-4-3-6 1-2 2-4 2-7 0-7-6-12-14-12z' fill='none' stroke='%23e8b664' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="head" id="head">
+  <a class="brand" href="#top">
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12c-9 0-15 5.5-15 13 0 3 1 5.5 2.5 7.5C17.5 34.5 16 37 16 40c0 7 7 12 16 12s16-5 16-12c0-3-1.5-5.5-3.5-7.5C46 30.5 47 28 47 25c0-7.5-6-13-15-13z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M32 20v24M25 27h14M24 37h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg>
+    <span class="brand-name">عقلك حكاية</span>
+  </a>
+  <nav class="head-nav" id="headNav" hidden>
+    <a href="#episodes" data-nav="episodes">الحلقات</a>
+    <a href="#shorts" data-nav="shorts">شورتس</a>
+  </nav>
+  <a class="btn btn-ghost head-cta" id="headCta" href="#gate">اشترك</a>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="eyebrow">قناة عربية عن العقل البشري</p>
+    <h1 class="hero-title">عقلك حكاية</h1>
+    <p class="hero-lede">
+      كل فيديو بيحكي لك حكاية من جوّا دماغك: ليه بنفتكر، وليه بننسى، وليه بنحس باللي بنحس بيه —
+      بالعلم ومن غير خرافات، وبالعامية المصرية.
+    </p>
+    <div class="hero-stats">
+      <div class="stat"><strong>10</strong><span>فيديو طويل</span></div>
+      <div class="stat"><strong>29</strong><span>شورت</span></div>
+      <div class="stat"><strong>2,939</strong><span>مشترك</span></div>
+    </div>
+  </section>
+
+  <section class="gate" id="gate">
+    <div class="gate-card">
+      <div class="gate-badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </div>
+      <h2>المحتوى كله مقفول</h2>
+      <p class="gate-text">اضغط زرار الاشتراك وهيفتح على طول: كل الحلقات الطويلة وكل الشورتس، من غير ما تسيب إيميل ومن غير كارت.</p>
+      <button class="btn btn-primary btn-lg" id="subscribeBtn" type="button">
+        <span>اشترك مجاناً وافتح المحتوى</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p class="fine">مجاناً دلوقتي. مفيش دفع ولا تسجيل حساب.</p>
+    </div>
+  </section>
+
+  <section class="teaser" id="teaser" aria-hidden="true">
+    <div class="teaser-grid" id="teaserGrid"></div>
+    <div class="teaser-veil"><span>مقفول</span></div>
+  </section>
+
+  <section class="library" id="library" hidden>
+    <div class="lib-head">
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" role="tab" data-tab="episodes" type="button">الحلقات الطويلة</button>
+        <button class="tab" role="tab" data-tab="shorts" type="button">شورتس</button>
+      </div>
+      <p class="lib-count" id="libCount"></p>
+    </div>
+
+    <div id="panel-episodes" class="panel">
+      <div id="seriesWrap"></div>
+    </div>
+
+    <div id="panel-shorts" class="panel" hidden>
+      <div class="shorts-grid" id="shortsGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12c-9 0-15 5.5-15 13 0 3 1 5.5 2.5 7.5C17.5 34.5 16 37 16 40c0 7 7 12 16 12s16-5 16-12c0-3-1.5-5.5-3.5-7.5C46 30.5 47 28 47 25c0-7.5-6-13-15-13z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M32 20v24M25 27h14M24 37h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg>
+      <span>عقلك حكاية</span>
+    </div>
+    <a class="btn btn-outline" id="ytLink" href="https://www.youtube.com/channel/UC-XEjZEgsLcBb9FkV7rftYQ" target="_blank" rel="noopener">القناة على يوتيوب ↗</a>
+    <p class="foot-note">الحلقات والشورتس منشورة على يوتيوب. الأرقام محدّثة 11 ديسمبر 2026.</p>
+  </div>
+</footer>
+
+<div class="player" id="player" hidden>
+  <div class="player-backdrop" data-close="1"></div>
+  <div class="player-box" role="dialog" aria-modal="true" aria-label="مشغّل الفيديو">
+    <button class="player-close" id="playerClose" type="button" aria-label="قفل">✕</button>
+    <div class="player-frame" id="playerFrame"></div>
+    <div class="player-info">
+      <h3 id="playerTitle"></h3>
+      <a id="playerLink" href="#" target="_blank" rel="noopener">افتح على يوتيوب ↗</a>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
